@@ -1,0 +1,6 @@
+{
+  "name": "Vale's Pizza",
+  "description": "La página oficial de Vale's Pizza. Disfruta de la auténtica experiencia con pizzas artesanales de fermentación lenta, ofertas exclusivas en minutos e ingredientes extra personalizables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
